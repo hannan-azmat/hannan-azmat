@@ -1,8 +1,10 @@
 # 💫 About Me:
 
-Full-Stack Engineer with 6 years of experience owning products from the PostgreSQL schema to the shipped interface. Built **Trackivo** end to end as the only developer on the stack (NestJS APIs, four role-based web portals, Flutterwave payments) and led the twelve-module **SandSeekers** admin platform, closing a production concurrency defect with optimistic locking and real-time events. Builds Next.js and React web applications, ships Flutter and React Native apps to both stores, and works with LLMs, including a retrieval-grounded OpenAI pipeline that rejects any figure the sources don't contain. Integrates payment, messaging and travel APIs, writes API specifications that align clients before build, and authored the clean-coding standards used across company teams.
+Full-Stack Engineer with 6 years of experience owning products from the PostgreSQL schema to the shipped interface. Built a fleet-tracking platform end to end as the only developer on the stack (NestJS APIs, four role-based web portals, Flutterwave payments) and led a twelve-module property CRM admin platform, closing a production concurrency defect with optimistic locking and real-time events. Builds Next.js and React web applications, ships Flutter and React Native apps to both stores, and works with LLMs, including a retrieval-grounded OpenAI pipeline that rejects any figure the sources don't contain. Integrates payment, messaging and travel APIs, writes API specifications that align clients before build, and authored the clean-coding standards used across company teams.
 
 📍 Lahore, Pakistan · 📧 [hannanazmat@gmail.com](mailto:hannanazmat@gmail.com)
+
+🌐 [Portfolio](https://hannan-azmat.vercel.app) · 💼 [LinkedIn](https://www.linkedin.com/in/muhammad-hannan-azmat/) · ✍️ [Medium](https://medium.com/@hannan.azmat)
 
 # 💻 Tech Stack:
 
@@ -10,14 +12,16 @@ Full-Stack Engineer with 6 years of experience owning products from the PostgreS
 
 # 🚀 Featured Work:
 
+_Client work is under NDA, so projects are described by what I built, not by name._
+
 | Project | Role | Highlights |
 |---|---|---|
-| **Trackivo** | Sole Full-Stack Developer | NestJS, PostgreSQL, 4 role-based portals, Flutterwave payments, Flutter mobile app |
-| **SandSeekers** | Technical Lead | 12-module Next.js admin portal & CRM, RBAC, optimistic locking, Expo mobile app |
-| **S40S** | Technical Lead | eCommerce platform, modular NestJS backend, TypeORM |
-| **FlyNow** | Developer | Next.js flight booking, airline API integrations |
-| **Chronicle** | Solo Developer | Flutter + FastAPI, retrieval-grounded OpenAI content pipeline |
-| **AstroMatrix** | Lead Developer | Flutter (iOS/Android/Web), Node.js, MongoDB, real-time chat |
+| **Fleet Tracking Platform** | Sole Full-Stack Developer | NestJS, PostgreSQL, 4 role-based portals, Flutterwave payments, Flutter mobile app |
+| **Property CRM Platform** | Technical Lead | 12-module Next.js admin portal & CRM, RBAC, optimistic locking, Expo mobile app |
+| **Commerce Platform** | Technical Lead | eCommerce platform, modular NestJS backend, TypeORM |
+| **Travel Booking Platform** | Developer | Next.js flight booking, airline API integrations |
+| **History Reading App** | Solo Developer | Flutter + FastAPI, retrieval-grounded OpenAI content pipeline |
+| **Astrology Platform** | Lead Developer | Flutter (iOS/Android/Web), Node.js, MongoDB, real-time chat |
 | **Book Reader** | Developer | Photo to English & Urdu audio, OCR + TTS |
 
 # 📊 GitHub Stats:
